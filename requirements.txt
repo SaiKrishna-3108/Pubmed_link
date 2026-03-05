@@ -1,0 +1,22 @@
+# Agentic AI Research Paper Collector — Python dependencies
+# Install: pip install -r requirements.txt
+# For GPU: pip install torch --index-url https://download.pytorch.org/whl/cu121
+
+# ── Agents & orchestration ───────────────────────────────────────────────
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-ollama>=0.2.0
+langchain-core>=0.3.0
+
+# ── Search ────────────────────────────────────────────────────────────────
+duckduckgo-search>=6.0.0
+requests>=2.32.0
+
+# ── Output ────────────────────────────────────────────────────────────────
+openpyxl>=3.1.0
+
+# ── CLI display ───────────────────────────────────────────────────────────
+rich>=13.0.0
+
+# ── Optional GPU (install separately for your CUDA version) ──────────────
+# pip install torch --index-url https://download.pytorch.org/whl/cu121
